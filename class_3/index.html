@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .main-card{
+            background: orange;
+            width: 100%;
+            height: 100vh;
+            padding: 20px;
+        }
+
+        .main-card h1{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .card-section{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            padding: 20px;
+            gap: 34px;
+            height: 80%;
+        }
+
+        .card-section .card{
+            background: #e0d5d5;
+            border-radius: 10px;
+            width: 20%;
+            overflow: hidden;
+        }
+
+        .card .card-image img{
+            width: 100%;
+            height: 253px;
+            object-fit: cover;
+        }
+
+        .card-content{
+            padding: 20px;
+        }
+
+        .card-content h2{
+            margin-bottom: 10px;
+        }
+
+        .card-content p{
+            margin-bottom: 15px;
+        }
+
+        .card-content button{
+            background: blue;
+            color: #fff;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <section>
+       <div class="main-card">
+         <h1>Card Grid Section</h1>
+
+            <div class="card-section">
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/200/300" alt="Card Image">
+                    </div>
+
+                    <div class="card-content">
+                        <h2>Card 1</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                        <button>Click Me</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/200/300" alt="Card Image">
+                    </div>
+
+                    <div class="card-content">
+                        <h2>Card 2</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                        <button>Click Me</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/200/300" alt="Card Image">
+                    </div>
+
+                    <div class="card-content">
+                        <h2>Card 3</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                        <button>Click Me</button>
+                    </div>
+                </div>
+
+            </div>
+       </div>
+    </section>
+</body>
+</html>

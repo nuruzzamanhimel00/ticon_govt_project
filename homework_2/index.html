@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accessories Table</title>
+
+    <style>
+        .main-table{
+                border-collapse: separate;
+            border-spacing: 3px;
+            border: 1px solid #7c7c7c;
+        }
+        table{
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th,td{
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th{
+            background: lightgray;
+        }
+
+        .qty{
+            background-color: #ece7bd;
+        }
+
+        img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+    </style>
+
+</head>
+
+<body>
+<h1 style="text-align: center;">Home Work 02</h1>
+<table class="main-table">
+
+    <tr>
+        <th>IMAGE</th>
+        <th>Name</th>
+        <th>Accessories</th>
+        <th>Qty</th>
+        <th>Action</th>
+    </tr>
+
+    <!-- John -->
+
+    <tr>
+        <td rowspan="2">
+            <img src="https://picsum.photos/200/300">
+        </td>
+
+        <td rowspan="2">John</td>
+
+        <td>Cable</td>
+
+        <td>1</td>
+
+        <td rowspan="2">Delete</td>
+    </tr>
+
+    <tr>
+        <td>Standart</td>
+        <td>3</td>
+    </tr>
+
+
+    <!-- James -->
+
+    <tr>
+
+        <td rowspan="3">
+            <img src="https://picsum.photos/200/300">
+        </td>
+
+        <td rowspan="3">James</td>
+
+        <td>Screen</td>
+
+        <td class="qty">1</td>
+
+        <td rowspan="3">Delete</td>
+
+    </tr>
+
+    <tr>
+        <td>CPU</td>
+        <td class="qty">1</td>
+    </tr>
+
+    <tr>
+        <td>Memory</td>
+        <td class="qty">2</td>
+    </tr>
+
+</table>
+
+</body>
+</html>

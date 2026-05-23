@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Beginner Portfolio Website</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #e6f2ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .header{
+            text-align: center;
+            background-color: #3399ff;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2{
+            color: #0066cc;
+        }
+
+        .about,
+        .skills,
+        .table-section,
+        .contact{
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        img{
+            width: 250px;
+            height: 250px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+
+        ul, ol{
+            padding-left: 20px;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th, td{
+            padding: 10px;
+            text-align: center;
+        }
+
+        input,
+        textarea,
+        select{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        button{
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover{
+            background-color: #004080;
+        }
+
+        footer{
+            text-align: center;
+            background-color: #3399ff;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <h1>My Personal Portfolio</h1>
+
+            <p>Welcome To My Website</p>
+
+        </div>
+
+        <!-- About -->
+
+        <div class="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                <b>Name:</b> Bikrom Roy
+            </p>
+
+            <p>
+                I am a beginner web design student.
+            </p>
+
+            <p>
+                I love coding and creating websites.
+            </p>
+
+        </div>
+
+        <!-- Images -->
+
+        <div class="about">
+
+            <h2>My Pictures</h2>
+
+            <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d">
+
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330">
+
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e">
+
+        </div>
+
+        <!-- Skills -->
+
+        <div class="skills">
+
+            <h2>My Skills</h2>
+
+            <ul>
+
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+
+            </ul>
+
+            <h2>Learning Goals</h2>
+
+            <ol>
+
+                <li>Become Web Designer</li>
+                <li>Become Freelancer</li>
+                <li>Build Own Company</li>
+
+            </ol>
+
+        </div>
+
+        <!-- Table -->
+
+        <div class="table-section">
+
+            <h2>Student Information</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Skill</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Bikrom</td>
+                    <td>22</td>
+                    <td>HTML</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Rahim</td>
+                    <td>20</td>
+                    <td>CSS</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Karim</td>
+                    <td>21</td>
+                    <td>JavaScript</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+        <div class="table-section">
+
+            <!-- Link Section -->
+
+            <h2>Visit My Facebook</h2>
+
+            <a href="https://facebook.com" target="_blank">
+                Click Here
+            </a>
+
+            <hr>
+
+             <!-- Audio Section -->
+
+            <h2>Audio</h2>
+
+            <audio controls>
+
+                <source src="https://www.youtube.com/watch?v=QtKQ3Dd324A">
+
+            </audio>
+
+            <hr>
+
+            <!-- Video Section -->
+
+            <h2>Video</h2>
+
+            <video width="400" controls>
+
+                <source src="https://www.youtube.com/live/QtKQ3Dd324A?si=EPCtX1OdLhWGWuCw">
+
+            </video>
+
+             <!-- YouTube Video -->
+
+            <h2>YouTube Video</h2>
+
+           <iframe width="420" height="315"
+            src="https://www.youtube.com/embed/tgbNymZ7vqY">
+            </iframe>
+            <hr>
+
+            <!-- Button Section -->
+
+    <h2>Button</h2>
+
+    <button>Click Me</button>
+
+    <hr>
+
+    <!-- Marquee Section -->
+
+    <marquee behavior="" direction="">
+        Welcome To My Website
+    </marquee>
+
+    <hr>
+
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <div class="contact">
+
+            <h2>Registration Form</h2>
+
+            <form>
+
+                <label>Full Name</label>
+
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email</label>
+
+                <input type="email" placeholder="Enter your email">
+
+                <label>Password</label>
+
+                <input type="password">
+
+                <label>Phone Number</label>
+
+                <input type="tel" placeholder="01XXXXXXXXX">
+
+                <label>Country</label>
+
+                <select>
+
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                    <option>Japan</option>
+
+                </select>
+
+                <label>Your Message</label>
+
+                <textarea rows="5"></textarea>
+                <label>Phone Number:</label><br>
+            <input type="tel" placeholder="01XXXXXXXXX">
+            <br><br>
+
+            <label>Website URL:</label><br>
+            <input type="url" placeholder="https://example.com">
+            <br><br>
+
+            <label>Search:</label><br>
+            <input type="search" placeholder="Search here">
+            <br><br>
+
+            <label>Age:</label><br>
+            <input type="number" min="18" max="40">
+            <br><br>
+
+            <label>Skill Level:</label><br>
+            <input type="range" min="0" max="100">
+            <br><br>
+
+            <label>Select Month:</label><br>
+            <input type="month">
+            <br><br>
+
+            <label>Select Week:</label><br>
+            <input type="week">
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" name="gender"> Male
+
+            <input type="radio" name="gender"> Female
+
+            <br><br>
+
+            <label>Skills:</label><br>
+
+            <input type="checkbox"> HTML
+
+            <input type="checkbox"> CSS
+
+            <input type="checkbox"> JavaScript
+
+            <br><br>
+
+            <label>Country:</label><br>
+
+            <select>
+
+                <option>Bangladesh</option>
+                <option>India</option>
+                <option>Japan</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Your Message:</label><br>
+
+            <textarea rows="5" cols="30"></textarea>
+
+            <br><br>
+
+            <label>Readonly Field:</label><br>
+
+            <input type="text"
+                value="This is Readonly"
+                readonly>
+
+            <br><br>
+
+            <label>Disabled Field:</label><br>
+
+            <input type="text"
+                value="Disabled Input"
+                disabled>
+
+            <br><br>
+
+            <input type="hidden" value="Hidden Data">
+
+            <label>Image Button:</label><br>
+
+            <input type="image"
+                src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png"
+                width="50" height="50" style="width: 20%;height: 20%;">
+
+            <br><br>
+
+
+                <button type="submit">
+
+                    Register
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            Copyright © 2026
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
